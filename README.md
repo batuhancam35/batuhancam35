@@ -1,16 +1,51 @@
-## Hi there 👋
+<!-- Batuhan Çam GitHub Profile README -->
 
-<!--
-**batuhancam35/batuhancam35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">👋 Hi, I'm Batuhan </h1>
 
-Here are some ideas to get you started:
+<p align="center">
+🎓 <b>Computer Programming Student</b> at <i>Near East University</i><br>
+🌍 Based in Turkey | 🚀 Preparing for career in <b>Germany</b><br>
+💡 Passionate about <b>Artificial Intelligence</b>, <b>Data Science</b> & <b>Software Engineering</b>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧠 About Me
+I'm a developer who loves solving real-world problems with data and code.  
+Currently building my foundation in *AI & Data Science*, while continuously learning new technologies.  
+
+- 🔍 Always exploring and improving myself daily  
+- 💬 Languages: English (Fluent), Turkish (Native), learning German 🇩🇪 (Target: B2 by June 2025)  
+- 🧩 Interests: Machine Learning, Data Visualization, and AI Automation  
+
+---
+
+### 🛠 Tech Stack
+
+| Category | Tools |
+|-----------|--------|
+| 💻 *Languages* | Python, JavaScript, SQL, C# |
+| 🧠 *AI/ML* | Scikit-Learn, TensorFlow, PyTorch |
+| 📊 *Data Tools* | Pandas, NumPy, Matplotlib, Tableau |
+| ☁ *Cloud* | AWS, Google Cloud, GitHub Actions |
+| 🌐 *Web* | HTML, CSS, React |
+| 🗃 *Databases* | MySQL, SQLite |
+
+---
+
+### 🚀 Current Goals
+- Finish the *12-Month AI & Data Science Certification Plan* 🧩  
+- Reach *German B2 Level* by June 2025 🇩🇪  
+- Build a professional portfolio of *AI projects* on GitHub  
+
+---
+
+### 📫 Contact Me
+<p align="left">
+  <a href="mailto:batuhancambusiness@hotmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
+</p>
+
+---
+
+⭐ "Code. Learn. Improve. Repeat."
